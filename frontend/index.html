@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Intelligent Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Fixed Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>WEATHER APP</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">Dashboard</li>
+                    <li>Settings</li>
+                    <li>About</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Search Bar -->
+            <div class="search-section">
+                <input type="text" id="city-search" placeholder="Search for a city..." />
+                <button id="search-btn">Search</button>
+            </div>
+
+            <!-- Main Weather Card -->
+            <div class="main-weather-card">
+                <div class="location">
+                    <h2 id="city-country">Loading...</h2>
+                </div>
+                <div class="datetime">
+                    <p id="day-date">Loading...</p>
+                </div>
+                <div class="temperature">
+                    <span id="current-temp">0</span>
+                    <span class="unit-toggle" id="unit-toggle">°C</span>
+                </div>
+                <div class="condition">
+                    <img id="weather-icon" src="" alt="Weather Icon" />
+                    <p id="weather-condition">Loading...</p>
+                </div>
+                <div class="high-low">
+                    <p>H: <span id="high-temp">0</span>° L: <span id="low-temp">0</span>°</p>
+                </div>
+                <div class="feels-like">
+                    <p>Feels like <span id="feels-like">0</span>°</p>
+                </div>
+            </div>
+
+            <!-- Today’s Highlights -->
+            <div class="highlights-section">
+                <h3>Today’s Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <h4>Chance of Rain</h4>
+                        <p id="rain-chance">0%</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>UV Index</h4>
+                        <p id="uv-index">N/A</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>Wind Status</h4>
+                        <p id="wind-speed">0 km/h</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>Humidity</h4>
+                        <p id="humidity">0%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Forecast Section -->
+            <div class="forecast-section">
+                <div class="forecast-header">
+                    <h3 id="forecast-title">Hourly Forecast</h3>
+                    <div class="toggle">
+                        <button id="today-btn" class="active">Today</button>
+                        <button id="week-btn">Week</button>
+                    </div>
+                </div>
+                <div class="forecast-content" id="forecast-content">
+                    <!-- Hourly or Daily cards will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Sunrise & Sunset -->
+            <div class="sun-section">
+                <h3>Sunrise & Sunset</h3>
+                <div class="sun-card">
+                    <div class="sun-item">
+                        <p>Sunrise</p>
+                        <span id="sunrise">00:00 AM</span>
+                    </div>
+                    <div class="sun-item">
+                        <p>Sunset</p>
+                        <span id="sunset">00:00 PM</span>
+                    </div>
+                    <div class="sun-item">
+                        <p>Day Length</p>
+                        <span id="day-length">0h 0m</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Cities -->
+            <div class="other-cities-section">
+                <h3>Other Cities</h3>
+                <div class="cities-grid">
+                    <!-- Example cities, can be hardcoded or dynamic -->
+                    <div class="city-card">
+                        <h4>London, GB</h4>
+                        <p>15°C</p>
+                        <p>H: 18° L: 12°</p>
+                        <img src="http://openweathermap.org/img/wn/01d.png" alt="Sunny" />
+                    </div>
+                    <div class="city-card">
+                        <h4>New York, US</h4>
+                        <p>20°C</p>
+                        <p>H: 22° L: 18°</p>
+                        <img src="http://openweathermap.org/img/wn/02d.png" alt="Cloudy" />
+                    </div>
+                    <div class="city-card">
+                        <h4>Tokyo, JP</h4>
+                        <p>25°C</p>
+                        <p>H: 28° L: 22°</p>
+                        <img src="http://openweathermap.org/img/wn/10d.png" alt="Rainy" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weather Advice -->
+            <div class="advice-section">
+                <h3>Weather Advice</h3>
+                <p id="weather-advice">Loading advice...</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
